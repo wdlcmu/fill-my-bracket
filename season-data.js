@@ -1,23 +1,24 @@
 /* Fill My Bracket - season data (projected field + rankings snapshots).
    THE RE-BASE POINT: a refresh replaces this file's field block with the
    newest bracketology projection and appends one rankings snapshot.
-   Field: ESPN Bracketology (Joe Lunardi), updated Nov. 17, 2026,
-   installed Nov. 23, 2026. It replaces the ESPN Nov. 10, 2026 field
-   because ESPN published the fresher complete projection. Its teams'
-   ap fields carry the Nov. 23, 2026 AP ranks.
+   Field: CBS Sports Bracketology, Thanksgiving-week update dated
+   Nov. 27, 2026, installed Nov. 30, 2026. It replaces the ESPN
+   Nov. 17, 2026 field because CBS published the fresher complete
+   projection, verified whole from two full reproductions that agree
+   team for team. Its teams' ap fields carry the Nov. 30, 2026 AP ranks.
    Rankings: Preseason AP Top 25 (Oct. 19, 2026) + AP Top 25, Week 1
    (Nov. 9, 2026) + AP Top 25, Week 2 (Nov. 16, 2026) + AP Top 25,
-   Week 3 (Associated Press, Nov. 23, 2026). */
+   Week 3 (Nov. 23, 2026) + AP Top 25, Week 4 (Nov. 30, 2026). */
 window.FMB_SEASON = {
  "field": {
-  "id": "mens-projected-2027-2026-11-17",
-  "label": "Mock bracket - projected 2027 field, Nov 17, 2026",
+  "id": "mens-projected-2027-2026-11-27",
+  "label": "Mock bracket - projected 2027 field, Nov 27, 2026",
   "tournament": "men",
-  "asOf": "2026-11-17",
-  "asOfLabel": "Field projected Nov 17, 2026",
-  "sourceName": "ESPN Bracketology (Joe Lunardi)",
-  "sourceDate": "Nov. 17, 2026",
-  "crossCheck": "CBS Sports' own bracketology page still shows its Nov. 13, 2026 update as of Nov. 23; a newer CBS grid dated Nov. 20, 2026 circulates only in syndicated summaries and could not be verified whole from CBS itself, so the ESPN Nov. 17 field, read whole from ESPN, is the freshest complete projection installed.",
+  "asOf": "2026-11-27",
+  "asOfLabel": "Field projected Nov 27, 2026",
+  "sourceName": "CBS Sports Bracketology",
+  "sourceDate": "Nov. 27, 2026",
+  "crossCheck": "CBS Sports' own bracketology page still displays its Nov. 13, 2026 update as of Nov. 30; this grid is CBS's Nov. 27, 2026 Thanksgiving-week update, published as a full CBS article and reproduced whole, team for team, by Gators Wire on Nov. 30, 2026, with a conference breakdown that matches the grid. ESPN's newest update (Nov. 24, 2026, read whole from ESPN) is older, so the CBS Nov. 27 field is installed.",
   "regions": [
    {
     "name": "East",
@@ -28,12 +29,12 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-east-1-uconn",
-        "name": "UConn",
-        "conf": "Big East",
-        "mascot": "Huskies",
-        "colors": "navy and white",
-        "ap": 10
+        "id": "men27-east-1-florida",
+        "name": "Florida",
+        "conf": "SEC",
+        "mascot": "Gators",
+        "colors": "orange and blue",
+        "ap": 3
        }
       ]
      },
@@ -42,19 +43,19 @@ window.FMB_SEASON = {
       "playIn": true,
       "teams": [
        {
+        "id": "men27-east-16-howard",
+        "name": "Howard",
+        "conf": "MEAC",
+        "mascot": "Bison",
+        "colors": "navy and white",
+        "ap": null
+       },
+       {
         "id": "men27-east-16-american",
         "name": "American",
         "conf": "Patriot",
         "mascot": "Eagles",
         "colors": "red and blue",
-        "ap": null
-       },
-       {
-        "id": "men27-east-16-vermont",
-        "name": "Vermont",
-        "conf": "America East",
-        "mascot": "Catamounts",
-        "colors": "green and gold",
         "ap": null
        }
       ]
@@ -64,12 +65,12 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-east-8-indiana",
-        "name": "Indiana",
-        "conf": "Big Ten",
-        "mascot": "Hoosiers",
-        "colors": "cream and crimson",
-        "ap": 23
+        "id": "men27-east-8-pittsburgh",
+        "name": "Pittsburgh",
+        "conf": "ACC",
+        "mascot": "Panthers",
+        "colors": "blue and gold",
+        "ap": 25
        }
       ]
      },
@@ -78,11 +79,11 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-east-9-auburn",
-        "name": "Auburn",
-        "conf": "SEC",
-        "mascot": "Tigers",
-        "colors": "navy and orange",
+        "id": "men27-east-9-west-virginia",
+        "name": "West Virginia",
+        "conf": "Big 12",
+        "mascot": "Mountaineers",
+        "colors": "blue and gold",
         "ap": null
        }
       ]
@@ -92,12 +93,12 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-east-5-tennessee",
-        "name": "Tennessee",
-        "conf": "SEC",
-        "mascot": "Volunteers",
-        "colors": "orange and white",
-        "ap": 9
+        "id": "men27-east-5-memphis",
+        "name": "Memphis",
+        "conf": "American",
+        "mascot": "Tigers",
+        "colors": "blue and gray",
+        "ap": null
        }
       ]
      },
@@ -106,19 +107,19 @@ window.FMB_SEASON = {
       "playIn": true,
       "teams": [
        {
-        "id": "men27-east-12-tcu",
-        "name": "TCU",
-        "conf": "Big 12",
-        "mascot": "Horned Frogs",
-        "colors": "purple and white",
+        "id": "men27-east-12-auburn",
+        "name": "Auburn",
+        "conf": "SEC",
+        "mascot": "Tigers",
+        "colors": "navy and orange",
         "ap": null
        },
        {
-        "id": "men27-east-12-creighton",
-        "name": "Creighton",
-        "conf": "Big East",
-        "mascot": "Bluejays",
-        "colors": "blue and white",
+        "id": "men27-east-12-florida-state",
+        "name": "Florida State",
+        "conf": "ACC",
+        "mascot": "Seminoles",
+        "colors": "garnet and gold",
         "ap": null
        }
       ]
@@ -128,12 +129,12 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-east-4-gonzaga",
-        "name": "Gonzaga",
-        "conf": "Pac-12",
-        "mascot": "Bulldogs",
-        "colors": "navy and white",
-        "ap": 22
+        "id": "men27-east-4-texas-tech",
+        "name": "Texas Tech",
+        "conf": "Big 12",
+        "mascot": "Red Raiders",
+        "colors": "red and black",
+        "ap": 9
        }
       ]
      },
@@ -142,11 +143,11 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-east-13-unc-wilmington",
-        "name": "UNC Wilmington",
-        "conf": "CAA",
-        "mascot": "Seahawks",
-        "colors": "teal and gold",
+        "id": "men27-east-13-wright-state",
+        "name": "Wright State",
+        "conf": "Horizon",
+        "mascot": "Raiders",
+        "colors": "green and gold",
         "ap": null
        }
       ]
@@ -156,25 +157,33 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-east-6-louisville",
-        "name": "Louisville",
+        "id": "men27-east-6-miami",
+        "name": "Miami",
         "conf": "ACC",
-        "mascot": "Cardinals",
-        "colors": "red and black",
-        "ap": 25
+        "mascot": "Hurricanes",
+        "colors": "orange and green",
+        "ap": 20
        }
       ]
      },
      {
       "seed": 11,
-      "playIn": false,
+      "playIn": true,
       "teams": [
        {
-        "id": "men27-east-11-high-point",
-        "name": "High Point",
-        "conf": "Big South",
-        "mascot": "Panthers",
-        "colors": "purple and white",
+        "id": "men27-east-11-cincinnati",
+        "name": "Cincinnati",
+        "conf": "Big 12",
+        "mascot": "Bearcats",
+        "colors": "red and black",
+        "ap": null
+       },
+       {
+        "id": "men27-east-11-seton-hall",
+        "name": "Seton Hall",
+        "conf": "Big East",
+        "mascot": "Pirates",
+        "colors": "blue and white",
         "ap": null
        }
       ]
@@ -184,12 +193,12 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-east-3-texas-tech",
-        "name": "Texas Tech",
-        "conf": "Big 12",
-        "mascot": "Red Raiders",
-        "colors": "red and black",
-        "ap": 5
+        "id": "men27-east-3-uconn",
+        "name": "UConn",
+        "conf": "Big East",
+        "mascot": "Huskies",
+        "colors": "navy and white",
+        "ap": 16
        }
       ]
      },
@@ -198,11 +207,11 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-east-14-akron",
-        "name": "Akron",
-        "conf": "MAC",
-        "mascot": "Zips",
-        "colors": "blue and gold",
+        "id": "men27-east-14-unc-wilmington",
+        "name": "UNC Wilmington",
+        "conf": "CAA",
+        "mascot": "Seahawks",
+        "colors": "teal and gold",
         "ap": null
        }
       ]
@@ -212,34 +221,26 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-east-7-lsu",
-        "name": "LSU",
-        "conf": "SEC",
-        "mascot": "Tigers",
-        "colors": "purple and gold",
-        "ap": 20
+        "id": "men27-east-7-baylor",
+        "name": "Baylor",
+        "conf": "Big 12",
+        "mascot": "Bears",
+        "colors": "green and gold",
+        "ap": null
        }
       ]
      },
      {
       "seed": 10,
-      "playIn": true,
+      "playIn": false,
       "teams": [
        {
-        "id": "men27-east-10-xavier",
-        "name": "Xavier",
-        "conf": "Big East",
-        "mascot": "Musketeers",
-        "colors": "blue and white",
-        "ap": null
-       },
-       {
-        "id": "men27-east-10-virginia-tech",
-        "name": "Virginia Tech",
-        "conf": "ACC",
-        "mascot": "Hokies",
-        "colors": "maroon and orange",
-        "ap": null
+        "id": "men27-east-10-ole-miss",
+        "name": "Ole Miss",
+        "conf": "SEC",
+        "mascot": "Rebels",
+        "colors": "navy and red",
+        "ap": 23
        }
       ]
      },
@@ -248,12 +249,12 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-east-2-illinois",
-        "name": "Illinois",
-        "conf": "Big Ten",
-        "mascot": "Fighting Illini",
-        "colors": "orange and blue",
-        "ap": 4
+        "id": "men27-east-2-virginia",
+        "name": "Virginia",
+        "conf": "ACC",
+        "mascot": "Cavaliers",
+        "colors": "navy and orange",
+        "ap": 2
        }
       ]
      },
@@ -262,19 +263,19 @@ window.FMB_SEASON = {
       "playIn": true,
       "teams": [
        {
-        "id": "men27-east-15-south-dakota-state",
-        "name": "South Dakota State",
-        "conf": "Summit",
-        "mascot": "Jackrabbits",
-        "colors": "blue and yellow",
+        "id": "men27-east-15-penn",
+        "name": "Penn",
+        "conf": "Ivy League",
+        "mascot": "Quakers",
+        "colors": "red and blue",
         "ap": null
        },
        {
-        "id": "men27-east-15-queens",
-        "name": "Queens",
-        "conf": "Atlantic Sun",
-        "mascot": "Royals",
-        "colors": "navy and gold",
+        "id": "men27-east-15-furman",
+        "name": "Furman",
+        "conf": "Southern",
+        "mascot": "Paladins",
+        "colors": "purple and white",
         "ap": null
        }
       ]
@@ -290,12 +291,12 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-south-1-florida",
-        "name": "Florida",
-        "conf": "SEC",
-        "mascot": "Gators",
-        "colors": "orange and blue",
-        "ap": 3
+        "id": "men27-south-1-houston",
+        "name": "Houston",
+        "conf": "Big 12",
+        "mascot": "Cougars",
+        "colors": "red and white",
+        "ap": 1
        }
       ]
      },
@@ -304,19 +305,19 @@ window.FMB_SEASON = {
       "playIn": true,
       "teams": [
        {
+        "id": "men27-south-16-siena",
+        "name": "Siena",
+        "conf": "MAAC",
+        "mascot": "Saints",
+        "colors": "green and gold",
+        "ap": null
+       },
+       {
         "id": "men27-south-16-bethune-cookman",
         "name": "Bethune-Cookman",
         "conf": "SWAC",
         "mascot": "Wildcats",
         "colors": "maroon and gold",
-        "ap": null
-       },
-       {
-        "id": "men27-south-16-liu",
-        "name": "LIU",
-        "conf": "NEC",
-        "mascot": "Sharks",
-        "colors": "black and gold",
         "ap": null
        }
       ]
@@ -326,11 +327,11 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-south-8-marquette",
-        "name": "Marquette",
-        "conf": "Big East",
-        "mascot": "Golden Eagles",
-        "colors": "blue and gold",
+        "id": "men27-south-8-minnesota",
+        "name": "Minnesota",
+        "conf": "Big Ten",
+        "mascot": "Golden Gophers",
+        "colors": "maroon and gold",
         "ap": null
        }
       ]
@@ -340,85 +341,7 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-south-9-saint-louis",
-        "name": "Saint Louis",
-        "conf": "Atlantic 10",
-        "mascot": "Billikens",
-        "colors": "blue and white",
-        "ap": null
-       }
-      ]
-     },
-     {
-      "seed": 5,
-      "playIn": false,
-      "teams": [
-       {
-        "id": "men27-south-5-miami",
-        "name": "Miami",
-        "conf": "ACC",
-        "mascot": "Hurricanes",
-        "colors": "orange and green",
-        "ap": 17
-       }
-      ]
-     },
-     {
-      "seed": 12,
-      "playIn": true,
-      "teams": [
-       {
-        "id": "men27-south-12-ole-miss",
-        "name": "Ole Miss",
-        "conf": "SEC",
-        "mascot": "Rebels",
-        "colors": "navy and red",
-        "ap": null
-       },
-       {
-        "id": "men27-south-12-georgetown",
-        "name": "Georgetown",
-        "conf": "Big East",
-        "mascot": "Hoyas",
-        "colors": "blue and gray",
-        "ap": null
-       }
-      ]
-     },
-     {
-      "seed": 4,
-      "playIn": false,
-      "teams": [
-       {
-        "id": "men27-south-4-michigan",
-        "name": "Michigan",
-        "conf": "Big Ten",
-        "mascot": "Wolverines",
-        "colors": "maize and blue",
-        "ap": null
-       }
-      ]
-     },
-     {
-      "seed": 13,
-      "playIn": false,
-      "teams": [
-       {
-        "id": "men27-south-13-uc-santa-barbara",
-        "name": "UC Santa Barbara",
-        "conf": "Big West",
-        "mascot": "Gauchos",
-        "colors": "blue and gold",
-        "ap": null
-       }
-      ]
-     },
-     {
-      "seed": 6,
-      "playIn": false,
-      "teams": [
-       {
-        "id": "men27-south-6-arkansas",
+        "id": "men27-south-9-arkansas",
         "name": "Arkansas",
         "conf": "SEC",
         "mascot": "Razorbacks",
@@ -428,23 +351,93 @@ window.FMB_SEASON = {
       ]
      },
      {
-      "seed": 11,
+      "seed": 5,
+      "playIn": false,
+      "teams": [
+       {
+        "id": "men27-south-5-ucla",
+        "name": "UCLA",
+        "conf": "Big Ten",
+        "mascot": "Bruins",
+        "colors": "blue and gold",
+        "ap": 14
+       }
+      ]
+     },
+     {
+      "seed": 12,
       "playIn": true,
       "teams": [
        {
-        "id": "men27-south-11-cincinnati",
-        "name": "Cincinnati",
-        "conf": "Big 12",
-        "mascot": "Bearcats",
-        "colors": "red and black",
+        "id": "men27-south-12-marquette",
+        "name": "Marquette",
+        "conf": "Big East",
+        "mascot": "Golden Eagles",
+        "colors": "blue and gold",
         "ap": null
        },
        {
-        "id": "men27-south-11-north-carolina",
-        "name": "North Carolina",
+        "id": "men27-south-12-virginia-tech",
+        "name": "Virginia Tech",
         "conf": "ACC",
-        "mascot": "Tar Heels",
-        "colors": "Carolina blue and white",
+        "mascot": "Hokies",
+        "colors": "maroon and orange",
+        "ap": null
+       }
+      ]
+     },
+     {
+      "seed": 4,
+      "playIn": false,
+      "teams": [
+       {
+        "id": "men27-south-4-louisville",
+        "name": "Louisville",
+        "conf": "ACC",
+        "mascot": "Cardinals",
+        "colors": "red and black",
+        "ap": 7
+       }
+      ]
+     },
+     {
+      "seed": 13,
+      "playIn": false,
+      "teams": [
+       {
+        "id": "men27-south-13-murray-state",
+        "name": "Murray State",
+        "conf": "Missouri Valley",
+        "mascot": "Racers",
+        "colors": "navy and gold",
+        "ap": null
+       }
+      ]
+     },
+     {
+      "seed": 6,
+      "playIn": false,
+      "teams": [
+       {
+        "id": "men27-south-6-indiana",
+        "name": "Indiana",
+        "conf": "Big Ten",
+        "mascot": "Hoosiers",
+        "colors": "cream and crimson",
+        "ap": 19
+       }
+      ]
+     },
+     {
+      "seed": 11,
+      "playIn": false,
+      "teams": [
+       {
+        "id": "men27-south-11-high-point",
+        "name": "High Point",
+        "conf": "Big South",
+        "mascot": "Panthers",
+        "colors": "purple and white",
         "ap": null
        }
       ]
@@ -454,12 +447,12 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-south-3-arizona",
-        "name": "Arizona",
-        "conf": "Big 12",
-        "mascot": "Wildcats",
-        "colors": "red and blue",
-        "ap": 8
+        "id": "men27-south-3-tennessee",
+        "name": "Tennessee",
+        "conf": "SEC",
+        "mascot": "Volunteers",
+        "colors": "orange and white",
+        "ap": 11
        }
       ]
      },
@@ -468,11 +461,11 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-south-14-furman",
-        "name": "Furman",
-        "conf": "Southern",
-        "mascot": "Paladins",
-        "colors": "purple and white",
+        "id": "men27-south-14-western-kentucky",
+        "name": "Western Kentucky",
+        "conf": "Conference USA",
+        "mascot": "Hilltoppers",
+        "colors": "red and white",
         "ap": null
        }
       ]
@@ -496,10 +489,10 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-south-10-villanova",
-        "name": "Villanova",
+        "id": "men27-south-10-xavier",
+        "name": "Xavier",
         "conf": "Big East",
-        "mascot": "Wildcats",
+        "mascot": "Musketeers",
         "colors": "blue and white",
         "ap": null
        }
@@ -510,12 +503,12 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-south-2-virginia",
-        "name": "Virginia",
-        "conf": "ACC",
-        "mascot": "Cavaliers",
-        "colors": "navy and orange",
-        "ap": 2
+        "id": "men27-south-2-michigan-state",
+        "name": "Michigan State",
+        "conf": "Big Ten",
+        "mascot": "Spartans",
+        "colors": "green and white",
+        "ap": 8
        }
       ]
      },
@@ -524,11 +517,11 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-south-15-liberty",
-        "name": "Liberty",
-        "conf": "Conference USA",
-        "mascot": "Flames",
-        "colors": "red and blue",
+        "id": "men27-south-15-mcneese",
+        "name": "McNeese",
+        "conf": "Southland",
+        "mascot": "Cowboys",
+        "colors": "purple and gold",
         "ap": null
        }
       ]
@@ -544,12 +537,12 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-midwest-1-michigan-state",
-        "name": "Michigan State",
+        "id": "men27-midwest-1-illinois",
+        "name": "Illinois",
         "conf": "Big Ten",
-        "mascot": "Spartans",
-        "colors": "green and white",
-        "ap": 11
+        "mascot": "Fighting Illini",
+        "colors": "orange and blue",
+        "ap": 4
        }
       ]
      },
@@ -558,19 +551,19 @@ window.FMB_SEASON = {
       "playIn": true,
       "teams": [
        {
-        "id": "men27-midwest-16-tennessee-state",
-        "name": "Tennessee State",
-        "conf": "OVC",
-        "mascot": "Tigers",
-        "colors": "navy and white",
+        "id": "men27-midwest-16-vermont",
+        "name": "Vermont",
+        "conf": "America East",
+        "mascot": "Catamounts",
+        "colors": "green and gold",
         "ap": null
        },
        {
-        "id": "men27-midwest-16-siena",
-        "name": "Siena",
-        "conf": "MAAC",
-        "mascot": "Saints",
-        "colors": "green and gold",
+        "id": "men27-midwest-16-tennessee-martin",
+        "name": "Tennessee-Martin",
+        "conf": "Ohio Valley",
+        "mascot": "Skyhawks",
+        "colors": "navy and orange",
         "ap": null
        }
       ]
@@ -580,12 +573,12 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-midwest-8-baylor",
-        "name": "Baylor",
-        "conf": "Big 12",
-        "mascot": "Bears",
-        "colors": "green and gold",
-        "ap": null
+        "id": "men27-midwest-8-lsu",
+        "name": "LSU",
+        "conf": "SEC",
+        "mascot": "Tigers",
+        "colors": "purple and gold",
+        "ap": 17
        }
       ]
      },
@@ -608,12 +601,12 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-midwest-5-vanderbilt",
-        "name": "Vanderbilt",
-        "conf": "SEC",
-        "mascot": "Commodores",
-        "colors": "black and gold",
-        "ap": 14
+        "id": "men27-midwest-5-st-johns",
+        "name": "St. John's",
+        "conf": "Big East",
+        "mascot": "Red Storm",
+        "colors": "red and white",
+        "ap": 15
        }
       ]
      },
@@ -622,19 +615,19 @@ window.FMB_SEASON = {
       "playIn": true,
       "teams": [
        {
-        "id": "men27-midwest-12-wisconsin",
-        "name": "Wisconsin",
-        "conf": "Big Ten",
-        "mascot": "Badgers",
-        "colors": "cardinal and white",
-        "ap": null
-       },
-       {
         "id": "men27-midwest-12-notre-dame",
         "name": "Notre Dame",
         "conf": "ACC",
         "mascot": "Fighting Irish",
         "colors": "navy and gold",
+        "ap": null
+       },
+       {
+        "id": "men27-midwest-12-oklahoma-state",
+        "name": "Oklahoma State",
+        "conf": "Big 12",
+        "mascot": "Cowboys",
+        "colors": "orange and black",
         "ap": null
        }
       ]
@@ -644,12 +637,12 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-midwest-4-st-johns",
-        "name": "St. John's",
-        "conf": "Big East",
-        "mascot": "Red Storm",
-        "colors": "red and white",
-        "ap": 13
+        "id": "men27-midwest-4-texas",
+        "name": "Texas",
+        "conf": "SEC",
+        "mascot": "Longhorns",
+        "colors": "burnt orange and white",
+        "ap": 5
        }
       ]
      },
@@ -658,11 +651,11 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-midwest-13-murray-state",
-        "name": "Murray State",
-        "conf": "Missouri Valley",
-        "mascot": "Racers",
-        "colors": "navy and gold",
+        "id": "men27-midwest-13-saint-louis",
+        "name": "Saint Louis",
+        "conf": "Atlantic 10",
+        "mascot": "Billikens",
+        "colors": "blue and white",
         "ap": null
        }
       ]
@@ -686,19 +679,19 @@ window.FMB_SEASON = {
       "playIn": true,
       "teams": [
        {
-        "id": "men27-midwest-11-purdue",
-        "name": "Purdue",
-        "conf": "Big Ten",
-        "mascot": "Boilermakers",
-        "colors": "black and gold",
+        "id": "men27-midwest-11-creighton",
+        "name": "Creighton",
+        "conf": "Big East",
+        "mascot": "Bluejays",
+        "colors": "blue and white",
         "ap": null
        },
        {
-        "id": "men27-midwest-11-nc-state",
-        "name": "NC State",
-        "conf": "ACC",
-        "mascot": "Wolfpack",
-        "colors": "red and white",
+        "id": "men27-midwest-11-vcu",
+        "name": "VCU",
+        "conf": "Atlantic 10",
+        "mascot": "Rams",
+        "colors": "black and gold",
         "ap": null
        }
       ]
@@ -708,12 +701,12 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-midwest-3-texas",
-        "name": "Texas",
-        "conf": "SEC",
-        "mascot": "Longhorns",
-        "colors": "burnt orange and white",
-        "ap": 7
+        "id": "men27-midwest-3-duke",
+        "name": "Duke",
+        "conf": "ACC",
+        "mascot": "Blue Devils",
+        "colors": "blue and white",
+        "ap": 13
        }
       ]
      },
@@ -722,11 +715,11 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-midwest-14-mcneese",
-        "name": "McNeese",
-        "conf": "Southland",
-        "mascot": "Cowboys",
-        "colors": "purple and gold",
+        "id": "men27-midwest-14-miami-ohio",
+        "name": "Miami (Ohio)",
+        "conf": "MAC",
+        "mascot": "RedHawks",
+        "colors": "red and white",
         "ap": null
        }
       ]
@@ -736,12 +729,12 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-midwest-7-usc",
-        "name": "USC",
-        "conf": "Big Ten",
-        "mascot": "Trojans",
-        "colors": "cardinal and gold",
-        "ap": 18
+        "id": "men27-midwest-7-texas-a-m",
+        "name": "Texas A&M",
+        "conf": "SEC",
+        "mascot": "Aggies",
+        "colors": "maroon and white",
+        "ap": null
        }
       ]
      },
@@ -750,12 +743,12 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-midwest-10-utah-state",
-        "name": "Utah State",
-        "conf": "Pac-12",
-        "mascot": "Aggies",
-        "colors": "navy and white",
-        "ap": null
+        "id": "men27-midwest-10-usc",
+        "name": "USC",
+        "conf": "Big Ten",
+        "mascot": "Trojans",
+        "colors": "cardinal and gold",
+        "ap": 22
        }
       ]
      },
@@ -764,12 +757,12 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-midwest-2-houston",
-        "name": "Houston",
+        "id": "men27-midwest-2-kansas",
+        "name": "Kansas",
         "conf": "Big 12",
-        "mascot": "Cougars",
-        "colors": "red and white",
-        "ap": 1
+        "mascot": "Jayhawks",
+        "colors": "blue and crimson",
+        "ap": 10
        }
       ]
      },
@@ -778,11 +771,11 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-midwest-15-montana-state",
-        "name": "Montana State",
-        "conf": "Big Sky",
-        "mascot": "Bobcats",
-        "colors": "blue and gold",
+        "id": "men27-midwest-15-james-madison",
+        "name": "James Madison",
+        "conf": "Sun Belt",
+        "mascot": "Dukes",
+        "colors": "purple and gold",
         "ap": null
        }
       ]
@@ -798,12 +791,12 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-west-1-duke",
-        "name": "Duke",
-        "conf": "ACC",
-        "mascot": "Blue Devils",
-        "colors": "blue and white",
-        "ap": 16
+        "id": "men27-west-1-arizona",
+        "name": "Arizona",
+        "conf": "Big 12",
+        "mascot": "Wildcats",
+        "colors": "red and blue",
+        "ap": 6
        }
       ]
      },
@@ -812,19 +805,19 @@ window.FMB_SEASON = {
       "playIn": true,
       "teams": [
        {
-        "id": "men27-west-16-howard",
-        "name": "Howard",
-        "conf": "MEAC",
-        "mascot": "Bison",
-        "colors": "navy and white",
+        "id": "men27-west-16-liu",
+        "name": "LIU",
+        "conf": "NEC",
+        "mascot": "Sharks",
+        "colors": "black and gold",
         "ap": null
        },
        {
-        "id": "men27-west-16-central-arkansas",
-        "name": "Central Arkansas",
+        "id": "men27-west-16-queens",
+        "name": "Queens",
         "conf": "Atlantic Sun",
-        "mascot": "Bears",
-        "colors": "purple and gray",
+        "mascot": "Royals",
+        "colors": "navy and gold",
         "ap": null
        }
       ]
@@ -834,11 +827,11 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-west-8-kentucky",
-        "name": "Kentucky",
-        "conf": "SEC",
-        "mascot": "Wildcats",
-        "colors": "blue and white",
+        "id": "men27-west-8-saint-marys",
+        "name": "Saint Mary's",
+        "conf": "West Coast",
+        "mascot": "Gaels",
+        "colors": "navy and red",
         "ap": null
        }
       ]
@@ -848,11 +841,11 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-west-9-ohio-state",
-        "name": "Ohio State",
-        "conf": "Big Ten",
-        "mascot": "Buckeyes",
-        "colors": "scarlet and gray",
+        "id": "men27-west-9-north-carolina",
+        "name": "North Carolina",
+        "conf": "ACC",
+        "mascot": "Tar Heels",
+        "colors": "Carolina blue and white",
         "ap": null
        }
       ]
@@ -862,26 +855,34 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-west-5-nebraska",
-        "name": "Nebraska",
-        "conf": "Big Ten",
-        "mascot": "Cornhuskers",
-        "colors": "scarlet and cream",
-        "ap": 21
+        "id": "men27-west-5-alabama",
+        "name": "Alabama",
+        "conf": "SEC",
+        "mascot": "Crimson Tide",
+        "colors": "crimson and white",
+        "ap": 24
        }
       ]
      },
      {
       "seed": 12,
-      "playIn": false,
+      "playIn": true,
       "teams": [
        {
-        "id": "men27-west-12-memphis",
-        "name": "Memphis",
-        "conf": "American",
-        "mascot": "Tigers",
-        "colors": "blue and gray",
-        "ap": 24
+        "id": "men27-west-12-depaul",
+        "name": "DePaul",
+        "conf": "Big East",
+        "mascot": "Blue Demons",
+        "colors": "blue and scarlet",
+        "ap": null
+       },
+       {
+        "id": "men27-west-12-san-diego-state",
+        "name": "San Diego State",
+        "conf": "Pac-12",
+        "mascot": "Aztecs",
+        "colors": "scarlet and black",
+        "ap": null
        }
       ]
      },
@@ -890,12 +891,12 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-west-4-alabama",
-        "name": "Alabama",
-        "conf": "SEC",
-        "mascot": "Crimson Tide",
-        "colors": "crimson and white",
-        "ap": 15
+        "id": "men27-west-4-gonzaga",
+        "name": "Gonzaga",
+        "conf": "Pac-12",
+        "mascot": "Bulldogs",
+        "colors": "navy and white",
+        "ap": null
        }
       ]
      },
@@ -904,11 +905,11 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-west-13-santa-clara",
-        "name": "Santa Clara",
-        "conf": "West Coast",
-        "mascot": "Broncos",
-        "colors": "red and white",
+        "id": "men27-west-13-uc-santa-barbara",
+        "name": "UC Santa Barbara",
+        "conf": "Big West",
+        "mascot": "Gauchos",
+        "colors": "blue and gold",
         "ap": null
        }
       ]
@@ -923,7 +924,7 @@ window.FMB_SEASON = {
         "conf": "Big 12",
         "mascot": "Cougars",
         "colors": "navy and white",
-        "ap": 19
+        "ap": 21
        }
       ]
      },
@@ -946,12 +947,12 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-west-3-ucla",
-        "name": "UCLA",
+        "id": "men27-west-3-nebraska",
+        "name": "Nebraska",
         "conf": "Big Ten",
-        "mascot": "Bruins",
-        "colors": "blue and gold",
-        "ap": 6
+        "mascot": "Cornhuskers",
+        "colors": "scarlet and cream",
+        "ap": 18
        }
       ]
      },
@@ -960,11 +961,11 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-west-14-wright-state",
-        "name": "Wright State",
-        "conf": "Horizon",
-        "mascot": "Raiders",
-        "colors": "green and gold",
+        "id": "men27-west-14-montana-state",
+        "name": "Montana State",
+        "conf": "Big Sky",
+        "mascot": "Bobcats",
+        "colors": "blue and gold",
         "ap": null
        }
       ]
@@ -974,11 +975,11 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-west-7-texas-a-m",
-        "name": "Texas A&M",
-        "conf": "SEC",
+        "id": "men27-west-7-utah-state",
+        "name": "Utah State",
+        "conf": "Pac-12",
         "mascot": "Aggies",
-        "colors": "maroon and white",
+        "colors": "navy and white",
         "ap": null
        }
       ]
@@ -988,11 +989,11 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-west-10-west-virginia",
-        "name": "West Virginia",
-        "conf": "Big 12",
-        "mascot": "Mountaineers",
-        "colors": "blue and gold",
+        "id": "men27-west-10-iowa",
+        "name": "Iowa",
+        "conf": "Big Ten",
+        "mascot": "Hawkeyes",
+        "colors": "black and gold",
         "ap": null
        }
       ]
@@ -1002,11 +1003,11 @@ window.FMB_SEASON = {
       "playIn": false,
       "teams": [
        {
-        "id": "men27-west-2-kansas",
-        "name": "Kansas",
-        "conf": "Big 12",
-        "mascot": "Jayhawks",
-        "colors": "blue and crimson",
+        "id": "men27-west-2-vanderbilt",
+        "name": "Vanderbilt",
+        "conf": "SEC",
+        "mascot": "Commodores",
+        "colors": "black and gold",
         "ap": 12
        }
       ]
@@ -1016,19 +1017,19 @@ window.FMB_SEASON = {
       "playIn": true,
       "teams": [
        {
-        "id": "men27-west-15-penn",
-        "name": "Penn",
-        "conf": "Ivy League",
-        "mascot": "Quakers",
-        "colors": "red and blue",
+        "id": "men27-west-15-st-thomas",
+        "name": "St. Thomas",
+        "conf": "Summit",
+        "mascot": "Tommies",
+        "colors": "purple and gray",
         "ap": null
        },
        {
-        "id": "men27-west-15-james-madison",
-        "name": "James Madison",
-        "conf": "Sun Belt",
-        "mascot": "Dukes",
-        "colors": "purple and gold",
+        "id": "men27-west-15-central-arkansas",
+        "name": "Central Arkansas",
+        "conf": "Atlantic Sun",
+        "mascot": "Bears",
+        "colors": "purple and gray",
         "ap": null
        }
       ]
@@ -1890,6 +1891,219 @@ window.FMB_SEASON = {
      }
     ],
     "othersReceivingVotes": "Texas A&M 96, Minnesota 25, Iowa State 20, Arkansas 16, Baylor 13, High Point 10, Pittsburgh 5, West Virginia 4, Seton Hall 2, Michigan 2, Notre Dame 2, Utah State 2, Georgetown 1, Texas State 1"
+   },
+   {
+    "date": "2026-11-30",
+    "pollName": "AP Top 25, Week 4",
+    "pollSource": "The Associated Press",
+    "pollReleaseDate": "2026-11-30",
+    "pollNote": "Fourth in-season AP poll, released Monday, Nov. 30, 2026. Houston holds No. 1 for a second week with 58 of 60 first-place votes; Virginia holds the other 2. Louisville is the biggest riser, vaulting 18 spots (25 to 7) after winning the Players Era 16 championship. Alabama is the biggest faller among teams still ranked (down 9, from 15 to 24); UCLA falls 8 and UConn 6. Gonzaga (was 22) and Memphis (was 24) fall out; Ole Miss and Pittsburgh enter. The projected field is CBS Sports Bracketology, Thanksgiving-week update dated Nov. 27, 2026: the 1-seeds are Houston, Florida, Illinois and Arizona, with Duke, Michigan State and UConn off the 1 line. Ole Miss and Pittsburgh have no model rank in the Nov. 1, 2026 Torvik read this page carries, so none is shown for them.",
+    "modelName": "Bart Torvik T-Rank",
+    "modelReadDate": "2026-11-01",
+    "firstSnapshot": false,
+    "rows": [
+     {
+      "rank": 1,
+      "team": "Houston",
+      "firstPlaceVotes": 58,
+      "modelRank": 6,
+      "prevRank": 1,
+      "projectedSeed": "South 1"
+     },
+     {
+      "rank": 2,
+      "team": "Virginia",
+      "firstPlaceVotes": 2,
+      "modelRank": 5,
+      "prevRank": 2,
+      "projectedSeed": "East 2"
+     },
+     {
+      "rank": 3,
+      "team": "Florida",
+      "firstPlaceVotes": 0,
+      "modelRank": 3,
+      "prevRank": 3,
+      "projectedSeed": "East 1"
+     },
+     {
+      "rank": 4,
+      "team": "Illinois",
+      "firstPlaceVotes": 0,
+      "modelRank": 7,
+      "prevRank": 4,
+      "projectedSeed": "Midwest 1"
+     },
+     {
+      "rank": 5,
+      "team": "Texas",
+      "firstPlaceVotes": 0,
+      "modelRank": 18,
+      "prevRank": 7,
+      "projectedSeed": "Midwest 4"
+     },
+     {
+      "rank": 6,
+      "team": "Arizona",
+      "firstPlaceVotes": 0,
+      "modelRank": 2,
+      "prevRank": 8,
+      "projectedSeed": "West 1"
+     },
+     {
+      "rank": 7,
+      "team": "Louisville",
+      "firstPlaceVotes": 0,
+      "modelRank": 9,
+      "prevRank": 25,
+      "projectedSeed": "South 4"
+     },
+     {
+      "rank": 8,
+      "team": "Michigan State",
+      "firstPlaceVotes": 0,
+      "modelRank": 11,
+      "prevRank": 11,
+      "projectedSeed": "South 2"
+     },
+     {
+      "rank": 9,
+      "team": "Texas Tech",
+      "firstPlaceVotes": 0,
+      "modelRank": 17,
+      "prevRank": 5,
+      "projectedSeed": "East 4"
+     },
+     {
+      "rank": 10,
+      "team": "Kansas",
+      "firstPlaceVotes": 0,
+      "modelRank": 4,
+      "prevRank": 12,
+      "projectedSeed": "Midwest 2"
+     },
+     {
+      "rank": 11,
+      "team": "Tennessee",
+      "firstPlaceVotes": 0,
+      "modelRank": 16,
+      "prevRank": 9,
+      "projectedSeed": "South 3"
+     },
+     {
+      "rank": 12,
+      "team": "Vanderbilt",
+      "firstPlaceVotes": 0,
+      "modelRank": 22,
+      "prevRank": 14,
+      "projectedSeed": "West 2"
+     },
+     {
+      "rank": 13,
+      "team": "Duke",
+      "firstPlaceVotes": 0,
+      "modelRank": 1,
+      "prevRank": 16,
+      "projectedSeed": "Midwest 3"
+     },
+     {
+      "rank": 14,
+      "team": "UCLA",
+      "firstPlaceVotes": 0,
+      "modelRank": 24,
+      "prevRank": 6,
+      "projectedSeed": "South 5"
+     },
+     {
+      "rank": 15,
+      "team": "St. John's",
+      "firstPlaceVotes": 0,
+      "modelRank": 33,
+      "prevRank": 13,
+      "projectedSeed": "Midwest 5"
+     },
+     {
+      "rank": 16,
+      "team": "UConn",
+      "firstPlaceVotes": 0,
+      "modelRank": 13,
+      "prevRank": 10,
+      "projectedSeed": "East 3"
+     },
+     {
+      "rank": 17,
+      "team": "LSU",
+      "firstPlaceVotes": 0,
+      "modelRank": null,
+      "prevRank": 20,
+      "projectedSeed": "Midwest 8"
+     },
+     {
+      "rank": 18,
+      "team": "Nebraska",
+      "firstPlaceVotes": 0,
+      "modelRank": 15,
+      "prevRank": 21,
+      "projectedSeed": "West 3"
+     },
+     {
+      "rank": 19,
+      "team": "Indiana",
+      "firstPlaceVotes": 0,
+      "modelRank": null,
+      "prevRank": 23,
+      "projectedSeed": "South 6"
+     },
+     {
+      "rank": 20,
+      "team": "Miami",
+      "firstPlaceVotes": 0,
+      "modelRank": 12,
+      "prevRank": 17,
+      "projectedSeed": "East 6"
+     },
+     {
+      "rank": 21,
+      "team": "BYU",
+      "firstPlaceVotes": 0,
+      "modelRank": 23,
+      "prevRank": 19,
+      "projectedSeed": "West 6"
+     },
+     {
+      "rank": 22,
+      "team": "USC",
+      "firstPlaceVotes": 0,
+      "modelRank": 37,
+      "prevRank": 18,
+      "projectedSeed": "Midwest 10"
+     },
+     {
+      "rank": 23,
+      "team": "Ole Miss",
+      "firstPlaceVotes": 0,
+      "modelRank": null,
+      "prevRank": null,
+      "projectedSeed": "East 10"
+     },
+     {
+      "rank": 24,
+      "team": "Alabama",
+      "firstPlaceVotes": 0,
+      "modelRank": 20,
+      "prevRank": 15,
+      "projectedSeed": "West 5"
+     },
+     {
+      "rank": 25,
+      "team": "Pittsburgh",
+      "firstPlaceVotes": 0,
+      "modelRank": null,
+      "prevRank": null,
+      "projectedSeed": "East 8"
+     }
+    ],
+    "othersReceivingVotes": "Creighton 111, Gonzaga 109, Memphis 86, Saint Mary's 41, Texas A&M 38, Utah State 38, Oregon State 10, Wichita State 8, High Point 7, Baylor 7, TCU 6, Notre Dame 5, Cincinnati 3, West Virginia 3, Missouri 3, Seton Hall 2, Iowa 2, Texas State 1, Arkansas 1"
    }
   ]
  }
