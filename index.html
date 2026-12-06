@@ -89,6 +89,28 @@
   .bracket-art svg { display: block; width: 100%; height: auto; }
   .bracket-art figcaption { margin-top: 0.6rem; font-size: 0.9375rem; font-weight: 600; color: var(--muted); }
   .bracket-art figcaption strong { color: var(--orange); }
+  /* 2026-12-06: the mock run drawn as a bracket grid (was prose bullets) */
+  .run-bracket { margin: 0 0 .9rem; }
+  .rb-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 .8rem; }
+  .rb-round { display: flex; flex-direction: column; min-width: 0; }
+  .rb-round-name { margin: 0 0 .5rem; font-size: .72rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--orange-soft); text-align: center; }
+  .rb-games { display: flex; flex-direction: column; justify-content: space-around; gap: .45rem; flex: 1; }
+  .rb-game { background: var(--navy); border: 1px solid var(--line); border-radius: 10px; padding: .38rem .55rem; }
+  .rb-game.rb-final { border-color: var(--orange); }
+  .rb-team { margin: 0; font-size: .86rem; line-height: 1.45; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .rb-seed { display: inline-block; min-width: 1.4em; font-size: .78rem; font-weight: 700; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .rb-team.rb-win { color: var(--cream); font-weight: 700; }
+  .rb-team.rb-win .rb-seed { color: var(--orange); }
+  .rb-strip { margin: .85rem 0 0; text-align: center; font-size: .95rem; }
+  .rb-strip strong { color: var(--orange-soft); }
+  @media (max-width: 640px) {
+    .rb-grid { display: block; }
+    .rb-round { margin-bottom: 1rem; }
+    .rb-round:last-child { margin-bottom: 0; }
+    .rb-games { display: grid; grid-template-columns: 1fr 1fr; gap: .45rem; }
+    .rb-round:last-child .rb-games { grid-template-columns: 1fr; }
+    .rb-team { white-space: normal; }
+  }
   /* 2026-11-01 interactive landing (Billy's 10x directive, benchmarked on
      worldcupprices.com): the counted facts become things you DO. One fact
      per card, the giant number is the hero of each card, a short plain
@@ -630,13 +652,46 @@ window.FLEET_CFG = {
     <div style="border:2px solid #2a4a7f;border-radius:14px;background:#0d2b57;padding:1.3rem 1.25rem;">
       <h2 id="run-example-heading" style="margin:0 0 .6rem;font-size:1.5rem;line-height:1.25;text-align:center;">One real mock run, finished</h2>
       <p style="margin:0 0 .9rem;">The five starting answers on the mock page: a few upsets, best mascot breaks ties, no champion pick, no little-guy boost, no conference ride. Run on the projected field, the site's own engine filled all 75 picks. One region, the East:</p>
-      <ul style="margin:0 0 .9rem;padding-left:1.2rem;line-height:1.65;">
-        <li>First round: Duke over LIU, Arkansas over Indiana, Kansas over Yale, Alabama over Merrimack.</li>
-        <li>Second round: Duke over Georgia, Kansas over Nebraska.</li>
-        <li>Regional final: Duke over Kansas.</li>
-        <li>Final Four: Duke, Houston, Florida and Michigan State.</li>
-        <li>Title game: Duke over Florida.</li>
-      </ul>
+      <div class="run-bracket">
+        <div class="rb-grid" role="img" aria-label="East region bracket from this mock run: Duke beats LIU, Georgia, Arkansas and Kansas to win the region.">
+          <div class="rb-round">
+            <h3 class="rb-round-name">First round</h3>
+            <div class="rb-games">
+              <div class="rb-game"><p class="rb-team rb-win"><span class="rb-seed">1</span>Duke</p><p class="rb-team"><span class="rb-seed">16</span>LIU</p></div>
+              <div class="rb-game"><p class="rb-team"><span class="rb-seed">8</span>Ohio State</p><p class="rb-team rb-win"><span class="rb-seed">9</span>Georgia</p></div>
+              <div class="rb-game"><p class="rb-team rb-win"><span class="rb-seed">5</span>Arkansas</p><p class="rb-team"><span class="rb-seed">12</span>Indiana</p></div>
+              <div class="rb-game"><p class="rb-team rb-win"><span class="rb-seed">4</span>Iowa State</p><p class="rb-team"><span class="rb-seed">13</span>UNC Wilmington</p></div>
+              <div class="rb-game"><p class="rb-team rb-win"><span class="rb-seed">6</span>Nebraska</p><p class="rb-team"><span class="rb-seed">11</span>Marquette</p></div>
+              <div class="rb-game"><p class="rb-team rb-win"><span class="rb-seed">3</span>Kansas</p><p class="rb-team"><span class="rb-seed">14</span>Yale</p></div>
+              <div class="rb-game"><p class="rb-team"><span class="rb-seed">7</span>Saint Louis</p><p class="rb-team rb-win"><span class="rb-seed">10</span>Clemson</p></div>
+              <div class="rb-game"><p class="rb-team rb-win"><span class="rb-seed">2</span>Alabama</p><p class="rb-team"><span class="rb-seed">15</span>Merrimack</p></div>
+            </div>
+          </div>
+          <div class="rb-round">
+            <h3 class="rb-round-name">Second round</h3>
+            <div class="rb-games">
+              <div class="rb-game"><p class="rb-team rb-win"><span class="rb-seed">1</span>Duke</p><p class="rb-team"><span class="rb-seed">9</span>Georgia</p></div>
+              <div class="rb-game"><p class="rb-team rb-win"><span class="rb-seed">5</span>Arkansas</p><p class="rb-team"><span class="rb-seed">4</span>Iowa State</p></div>
+              <div class="rb-game"><p class="rb-team"><span class="rb-seed">6</span>Nebraska</p><p class="rb-team rb-win"><span class="rb-seed">3</span>Kansas</p></div>
+              <div class="rb-game"><p class="rb-team"><span class="rb-seed">10</span>Clemson</p><p class="rb-team rb-win"><span class="rb-seed">2</span>Alabama</p></div>
+            </div>
+          </div>
+          <div class="rb-round">
+            <h3 class="rb-round-name">Sweet 16</h3>
+            <div class="rb-games">
+              <div class="rb-game"><p class="rb-team rb-win"><span class="rb-seed">1</span>Duke</p><p class="rb-team"><span class="rb-seed">5</span>Arkansas</p></div>
+              <div class="rb-game"><p class="rb-team rb-win"><span class="rb-seed">3</span>Kansas</p><p class="rb-team"><span class="rb-seed">2</span>Alabama</p></div>
+            </div>
+          </div>
+          <div class="rb-round">
+            <h3 class="rb-round-name">Regional final</h3>
+            <div class="rb-games">
+              <div class="rb-game rb-final"><p class="rb-team rb-win"><span class="rb-seed">1</span>Duke</p><p class="rb-team"><span class="rb-seed">3</span>Kansas</p></div>
+            </div>
+          </div>
+        </div>
+        <p class="rb-strip">Final Four: <strong>Duke, Houston, Florida and Michigan State</strong> &middot; Title game: <strong>Duke over Florida</strong></p>
+      </div>
       <p style="margin:0 0 .9rem;font-size:.9rem;">A real run of the mock engine, not a prediction: the field is projected (Nov 8, 2026, CBS Sports bracketology) and the picks are preference picks from those five answers.</p>
     </div>
   </section>
